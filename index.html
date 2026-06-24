@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>NestorAI | Housing Navigator</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="crisis">
+        In danger? <b><a href="tel:911">911</a></b> &nbsp;|&nbsp; Crisis: <b><a href="tel:988">988</a></b> &nbsp;|&nbsp; DV: <b><a href="tel:18779885559">1-877-988-5559</a></b> &nbsp;|&nbsp; Shelter: <b><a href="tel:211">211</a></b>
+        </div>
+        <div class="shell">
+        <aside class="sb">
+            <div class="sb-scroll">
+            <div class="logo"><i class="fa-solid fa-crow"></i><h2>Nestor<span>AI</span></h2></div>
+            
+            <div class="box">
+                <div class="box-title"><i class="fa-solid fa-earth-americas"></i> Your Location</div>
+                <p class="box-sub">Select your location to match with localized assistance programs near you.</p>
+                
+                <div class="ig">
+                    <label>Country</label>
+                    <select id="country"><option value="">Select Country</option></select>
+                </div>
+                <div class="ig">
+                    <label>State / Region</label>
+                    <select id="state" disabled><option value="">Select State</option></select>
+                </div>
+                <div class="ig">
+                    <label>City</label>
+                    <select id="city" disabled><option value="">Select City</option></select>
+                </div>
+                
+                <button class="btn" id="save-location-btn"><i class="fa-solid fa-location-dot"></i> Apply Location</button>
+                <div class="loc-badge" id="location-display"></div>
+            </div>
+            
+            <div class="box steps-panel" id="steps-panel">
+                <!-- <div class="box-title"><i class="fa-solid fa-route"></i> Case Stage</div> -->
+                <div class="tl" id="timeline"></div>
+                <div class="sec" style="margin-top:12px"><i class="fa-solid fa-list-check"></i> Next Steps</div>
+                <div id="steps-list"><p class="ph">Talk to Nestor &mdash; steps appear here.</p></div>
+                <div class="sec" style="margin-top:12px"><i class="fa-solid fa-hand-holding-heart"></i> Resources</div>
+                <div id="resources-list"><p class="ph">Resources will appear here.</p></div>
+                <button class="ghost" id="copy-btn"><i class="fa-solid fa-copy"></i> Copy steps &amp; resources</button>
+            </div>
+            
+            <div class="theme-section mb-3">
+                <label for="themeSelector" class="theme-label">Theme</label>
+                <select id="themeSelector" class="form-select form-select-sm theme-select">
+                    <option value="default">Default</option>
+                    <option value="midnight">Midnight</option>
+                    <option value="warm">Warm</option>
+                    <option value="forest">Forest</option>
+                    <option value="bubblegum">Bubblegum</option>
+                </select>
+            </div>
+
+            </div>
+            <div class="sb-foot">&copy; NestorAI 2026 &mdash; Not legal advice.</div>
+        
+        </aside>
+        
+        <main class="chat">
+            <header class="chat-hdr">
+            <div class="binfo">
+                <div class="av">N</div>
+                <div><h3>NestorAI</h3><p class="sub" id="loc-disp">Set your location to get started</p></div>
+            </div>
+            <div class="hdr-act">
+                <button class="hbtn" id="mute-btn" title="Mute voice"><i class="fa-solid fa-volume-high" id="mute-icon"></i></button>
+                <button class="hbtn" id="restart-btn" title="New conversation"><i class="fa-solid fa-rotate-left"></i></button>
+            </div>
+            </header>
+            
+            <div class="msgs" id="chat-messages">
+            <div class="msg bot"><div class="mc">Hello! I'm Nestor, your community support assistant. I am here to help you navigate financial assistance, housing resources, food banks, and legal aid programs. <br><br> Please let me know what kind of support you or your family are looking for today, or verify your location on the sidebar to filter local resources!</div></div>
+            </div>
+            
+            <div class="chips" id="quickChips">
+            <button class="chip" data-msg="I just got a notice from my landlord and don't know what it means.">Got a notice</button>
+            <button class="chip" data-msg="I'm behind on rent and worried about eviction.">Behind on rent</button>
+            <button class="chip" data-msg="I have a court date or eviction lawsuit.">In court</button>
+            <button class="chip" data-msg="I might lose my housing tonight or very soon.">Urgent / tonight</button>
+            <button class="chip" data-msg="I want to understand my rights as a renter.">Know my rights</button>
+            </div>
+            
+            <div class="inp-area">
+            <form id="chat-form" style="display:contents;">
+                <div class="inp-row">
+                <input type="text" id="txt" placeholder="Describe your situation..." autocomplete="off">
+                <button type="button" class="ibtn" id="mic" title="Tap to speak"><i class="fa-solid fa-microphone"></i></button>
+                <button type="submit" class="ibtn" id="snd" title="Send"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </form>
+            <div class="mic-note" id="mic-note"></div>
+            </div>
+            <p class="disc">Not legal advice &mdash; general information only. For urgent deadlines call legal aid the same day.</p>
+        </main>
+        </div>
+    <script src="script.js"></script>
+    </body>
+</html>

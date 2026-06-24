@@ -1,0 +1,406 @@
+{
+  "schema_version": "1.0",
+  "description": "Jurisdiction-tagged legal knowledge for the support assistant. Each entry applies to a specific scope (city/state/universal). The bot serves the most specific match for the user's location and always falls back to 'universal'. Los Angeles is the worked example; add other cities by copying a city entry and changing its jurisdiction + laws.",
+  "disclaimer": "This is general legal information, not legal advice. Laws change and every situation is different. For help with your specific case, contact a lawyer or your local legal aid organization as soon as possible.",
+  "jurisdictions_covered": [
+    {
+      "scope": "universal"
+    },
+    {
+      "scope": "state",
+      "country": "US",
+      "state": "CA"
+    },
+    {
+      "scope": "city",
+      "country": "US",
+      "state": "CA",
+      "city": "Los Angeles"
+    }
+  ],
+  
+  "topics": [
+    {
+      "id": "law-universal-001",
+      "topic": "Don't move out just because you got a notice",
+      "jurisdiction": {
+        "scope": "universal",
+        "country": null,
+        "state": null,
+        "city": null
+      },
+      "legal_basis": "General tenant-protection principle",
+      "summary": "In most places a landlord cannot force you out themselves. They must go through a court process, and only a law-enforcement officer can carry out an eviction after a judge orders it. Leaving the moment you get a notice can mean giving up rights you still have.",
+      "what_to_do": [
+        "Do not leave immediately based on a notice alone.",
+        "Read exactly what kind of notice it is and its deadline.",
+        "Get legal help before the deadline."
+      ],
+      "keywords": [
+        "got an eviction notice",
+        "do i have to move",
+        "landlord told me to leave",
+        "kicked out",
+        "notice to vacate",
+        "can my landlord force me out",
+        "evicted",
+        "being evicted",
+        "eviction",
+        "move out",
+        "desalojo",
+        "desalojado",
+        "me están desalojando",
+        "驱逐",
+        "被驱逐",
+        "퇴거",
+        "쫓겨나",
+        "bị đuổi",
+        "đuổi nhà"
+      ],
+      "example_prompts": [
+        "My landlord told me to move out, do I have to?",
+        "I got a notice on my door, what do I do?",
+        "Can my landlord kick me out without going to court?"
+      ],
+      "is_legal_advice": false
+    },
+    {
+      "id": "law-universal-002",
+      "topic": "Illegal 'self-help' evictions",
+      "jurisdiction": {
+        "scope": "universal",
+        "country": null,
+        "state": null,
+        "city": null
+      },
+      "legal_basis": "General tenant-protection principle",
+      "summary": "Landlords generally cannot lock you out, shut off your utilities, remove your doors, or take your belongings to force you to leave. These 'self-help' evictions are illegal in many places and can entitle you to damages.",
+      "what_to_do": [
+        "Document what happened (photos, dates, witnesses).",
+        "Contact local legal aid or a tenant rights agency right away.",
+        "Report illegal lockouts or utility shutoffs to local authorities."
+      ],
+      "keywords": [
+        "landlord changed locks",
+        "locked me out",
+        "shut off my utilities",
+        "turned off water",
+        "removed my stuff",
+        "illegal lockout",
+        "desalojo",
+        "desalojado",
+        "me están desalojando",
+        "驱逐",
+        "被驱逐",
+        "퇴거",
+        "쫓겨나",
+        "bị đuổi",
+        "đuổi nhà"
+      ],
+      "example_prompts": [
+        "My landlord changed the locks while I was out.",
+        "The landlord shut off my electricity to make me leave.",
+        "Can my landlord throw my things out?"
+      ],
+      "is_legal_advice": false
+    },
+    {
+      "id": "law-universal-003",
+      "topic": "Respond to court eviction papers on time",
+      "jurisdiction": {
+        "scope": "universal",
+        "country": null,
+        "state": null,
+        "city": null
+      },
+      "legal_basis": "General civil-procedure principle",
+      "summary": "Once a landlord files an eviction lawsuit and you are served with court papers, there is a strict deadline to file a written response. Missing it usually means you lose automatically (a 'default judgment') without ever seeing a judge. The exact deadline depends on where you live.",
+      "what_to_do": [
+        "Note the date you were served.",
+        "Find your local response deadline immediately (it can be just days).",
+        "Contact legal aid the same day if possible to help you file a response."
+      ],
+      "keywords": [
+        "served with eviction papers",
+        "court summons",
+        "unlawful detainer",
+        "eviction lawsuit",
+        "sued by my landlord",
+        "got court documents",
+        "evicted",
+        "being evicted",
+        "eviction",
+        "desalojo",
+        "desalojado",
+        "me están desalojando",
+        "驱逐",
+        "被驱逐",
+        "퇴거",
+        "쫓겨나",
+        "bị đuổi",
+        "đuổi nhà"
+      ],
+      "example_prompts": [
+        "I got served with eviction court papers.",
+        "My landlord is suing me to evict me, what now?",
+        "How long do I have to respond to an eviction lawsuit?"
+      ],
+      "is_legal_advice": false
+    },
+    {
+      "id": "law-universal-004",
+      "topic": "Document everything",
+      "jurisdiction": {
+        "scope": "universal",
+        "country": null,
+        "state": null,
+        "city": null
+      },
+      "legal_basis": "General evidentiary best practice",
+      "summary": "Written records strengthen your position in any housing dispute. Keep every notice, take dated photos of conditions, and put repair requests and important conversations in writing.",
+      "what_to_do": [
+        "Keep copies of all notices and your lease.",
+        "Photograph problems with dates.",
+        "Communicate with your landlord in writing when you can."
+      ],
+      "keywords": [
+        "proof against landlord",
+        "document repairs",
+        "keep records",
+        "landlord won't fix",
+        "evidence for court",
+        "desalojo",
+        "desalojado",
+        "me están desalojando",
+        "驱逐",
+        "被驱逐",
+        "퇴거",
+        "쫓겨나",
+        "bị đuổi",
+        "đuổi nhà"
+      ],
+      "example_prompts": [
+        "How do I prove my landlord won't make repairs?",
+        "What should I keep in case this goes to court?"
+      ],
+      "is_legal_advice": false
+    },
+    {
+      "id": "law-us-ca-001",
+      "topic": "California just-cause eviction protection (AB 1482)",
+      "jurisdiction": {
+        "scope": "state",
+        "country": "US",
+        "state": "CA",
+        "city": null
+      },
+      "legal_basis": "California Tenant Protection Act of 2019 (AB 1482), Civil Code 1946.2",
+      "summary": "Under California's AB 1482, tenants who have lived in a covered unit for 12 months (or 24 months if a new adult was added) generally cannot be evicted without a stated 'just cause.' Causes split into 'at-fault' (like unpaid rent or a lease violation) and 'no-fault' (like owner move-in). No-fault evictions usually require the landlord to pay relocation assistance of about one month's rent. Some properties are exempt, such as many single-family homes owned by individuals (if a specific written notice was given) and buildings under 15 years old.",
+      "what_to_do": [
+        "Check whether your unit is covered or exempt.",
+        "If the notice gives no valid cause, that may be a defense.",
+        "For a no-fault eviction, find out if you're owed relocation money."
+      ],
+      "keywords": [
+        "just cause",
+        "evicted without a reason",
+        "AB 1482",
+        "no fault eviction",
+        "relocation assistance",
+        "owner move in",
+        "tenant protection act california",
+        "evicted",
+        "being evicted",
+        "eviction",
+        "desalojo",
+        "desalojado",
+        "me están desalojando",
+        "驱逐",
+        "被驱逐",
+        "퇴거",
+        "쫓겨나",
+        "bị đuổi",
+        "đuổi nhà"
+      ],
+      "example_prompts": [
+        "Can my landlord evict me without giving a reason in California?",
+        "Am I owed relocation money if my landlord wants to move in?",
+        "What is AB 1482?"
+      ],
+      "is_legal_advice": false
+    },
+    {
+      "id": "law-us-ca-002",
+      "topic": "California rent increase cap (AB 1482)",
+      "jurisdiction": {
+        "scope": "state",
+        "country": "US",
+        "state": "CA",
+        "city": null
+      },
+      "legal_basis": "California Tenant Protection Act of 2019 (AB 1482), Civil Code 1947.12",
+      "summary": "For covered units, AB 1482 caps annual rent increases at 5% plus regional inflation (CPI), with a hard ceiling of 10% total in any 12-month period. Local rent control may set lower limits. A landlord must give written notice before a rent increase takes effect.",
+      "what_to_do": [
+        "Compare your increase against the 5%+CPI / 10% cap.",
+        "Check whether stricter local rent control applies.",
+        "If an increase looks unlawful, get it reviewed by legal aid."
+      ],
+      "keywords": [
+        "rent increase",
+        "rent went up",
+        "raised my rent",
+        "rent cap",
+        "too much rent increase",
+        "is my rent increase legal",
+        "desalojo",
+        "desalojado",
+        "me están desalojando",
+        "驱逐",
+        "被驱逐",
+        "퇴거",
+        "쫓겨나",
+        "bị đuổi",
+        "đuổi nhà",
+        "subieron la renta",
+        "aumento de renta",
+        "房租上涨",
+        "涨房租",
+        "집세 인상",
+        "tăng tiền thuê"
+      ],
+      "example_prompts": [
+        "My landlord raised my rent a lot, is that legal in California?",
+        "How much can my rent go up in a year?"
+      ],
+      "is_legal_advice": false
+    },
+    {
+      "id": "law-us-ca-003",
+      "topic": "California: deadline to answer an eviction lawsuit",
+      "jurisdiction": {
+        "scope": "state",
+        "country": "US",
+        "state": "CA",
+        "city": null
+      },
+      "legal_basis": "California Code of Civil Procedure 1167; AB 2347",
+      "summary": "If you're served with an Unlawful Detainer (eviction lawsuit) in California, you now have 10 business days (weekends and court holidays don't count) to file a written Answer with the court. Miss it and the landlord can win by default. Filing an Answer gets you a trial date where you can present your side.",
+      "what_to_do": [
+        "File your Answer (form UD-105) within 10 business days of being served.",
+        "Get legal aid help to prepare it.",
+        "Do not ignore the papers even if you think they're wrong."
+      ],
+      "keywords": [
+        "unlawful detainer",
+        "10 days to respond",
+        "answer eviction",
+        "UD-105",
+        "deadline to respond eviction",
+        "default judgment",
+        "desalojo",
+        "desalojado",
+        "me están desalojando",
+        "驱逐",
+        "被驱逐",
+        "퇴거",
+        "쫓겨나",
+        "bị đuổi",
+        "đuổi nhà"
+      ],
+      "example_prompts": [
+        "How many days do I have to respond to an eviction lawsuit in California?",
+        "I was served an unlawful detainer, what's the deadline?"
+      ],
+      "is_legal_advice": false
+    },
+    {
+      "id": "law-us-ca-la-001",
+      "topic": "Los Angeles: all units now have Just Cause protection",
+      "jurisdiction": {
+        "scope": "city",
+        "country": "US",
+        "state": "CA",
+        "city": "Los Angeles"
+      },
+      "legal_basis": "City of LA Just Cause Ordinance (JCO) & Rent Stabilization Ordinance (RSO)",
+      "summary": "In the City of Los Angeles, all rental units now have 'Just Cause' eviction protection. A landlord must state a legal reason from an approved list. For non-RSO units these protections begin after 6 months or the end of the first lease. Landlords must file any termination notice with the LA Housing Department within 3 business days, and no-fault evictions require relocation payments. Where both LA's rules and state AB 1482 apply, the stricter rule wins.",
+      "what_to_do": [
+        "Check if your notice states an approved just cause.",
+        "Check if your landlord filed the notice with LAHD (you can look it up).",
+        "Do not accept a 'cash for keys' offer under pressure — you can refuse and stay."
+      ],
+      "keywords": [
+        "los angeles eviction",
+        "LA just cause",
+        "RSO",
+        "cash for keys",
+        "LA tenant rights",
+        "la housing department",
+        "rent stabilization la",
+        "evicted",
+        "being evicted",
+        "eviction",
+        "desalojo",
+        "desalojado",
+        "me están desalojando",
+        "驱逐",
+        "被驱逐",
+        "퇴거",
+        "쫓겨나",
+        "bị đuổi",
+        "đuổi nhà"
+      ],
+      "example_prompts": [
+        "What are my eviction rights in the city of LA?",
+        "My LA landlord offered me cash to move out, do I have to take it?",
+        "Does my landlord have to give a reason to evict me in Los Angeles?"
+      ],
+      "is_legal_advice": false
+    },
+    {
+      "id": "law-us-ca-la-002",
+      "topic": "Los Angeles: free legal help and hotlines for eviction",
+      "jurisdiction": {
+        "scope": "city",
+        "country": "US",
+        "state": "CA",
+        "city": "Los Angeles"
+      },
+      "legal_basis": "Stay Housed LA / Right to Counsel; LAHD; We Are LA",
+      "summary": "LA tenants facing eviction can get free legal help. Stay Housed LA connects low-income tenants with lawyers, and qualifying tenants served with an eviction lawsuit may get free representation through the city's Right to Counsel program. The LA Housing Department runs a tenant hotline, and the We Are LA program helps people respond to notices.",
+      "what_to_do": [
+        "Stay Housed LA: (888) 694-0040 or stayhousedla.org.",
+        "LA Housing Department hotline: (866) 557-7368.",
+        "We Are LA hotline: (213) 584-1808.",
+        "Apply for legal help quickly — often within 30 days of court papers."
+      ],
+      "keywords": [
+        "free lawyer eviction la",
+        "stay housed la",
+        "right to counsel",
+        "la eviction help",
+        "tenant hotline los angeles",
+        "help responding to eviction la",
+        "evicted",
+        "being evicted",
+        "eviction",
+        "need a lawyer",
+        "desalojo",
+        "desalojado",
+        "me están desalojando",
+        "驱逐",
+        "被驱逐",
+        "퇴거",
+        "쫓겨나",
+        "bị đuổi",
+        "đuổi nhà"
+      ],
+      "example_prompts": [
+        "Where can I get a free lawyer for eviction in LA?",
+        "Is there a tenant hotline in Los Angeles?",
+        "Who helps me respond to an eviction notice in LA?"
+      ],
+      "is_legal_advice": false
+    }
+  ]
+}
